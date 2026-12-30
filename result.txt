@@ -1,0 +1,38 @@
+Job count: J1 arrival burst resource_need priority: J2 arrival burst resource_need priority: J3 arrival burst resource_need priority: J4 arrival burst resource_need priority: Total resource units available: t=0: admit J1
+t=0: admit J2
+t=3: finish J2
+t=3: admit J3
+t=5: finish J1
+t=5: admit J4
+t=7: finish J3
+t=7: finish J4
+
+Part 2: multiprogram FCFS
+Job       Start     Finish    TurnaroundWeighted
+J1        0         5         5         1.00
+J2        0         3         3         1.00
+J3        3         7         5         1.25
+J4        5         7         4         2.00
+Average turnaround=4.25, average weighted turnaround=1.31
+t=0 run J1 (priority 3)
+t=1 run J1 (priority 3)
+t=2 run J3 (priority 4)
+t=3 run J3 (priority 4)
+t=4 run J3 (priority 4)
+t=5 run J3 (priority 4)
+t=6 run J1 (priority 3)
+t=7 run J1 (priority 3)
+t=8 run J1 (priority 3)
+t=9 run J2 (priority 2)
+t=10 run J2 (priority 2)
+t=11 run J2 (priority 2)
+t=12 run J4 (priority 1)
+t=13 run J4 (priority 1)
+
+Part 3: preemptive priority
+Job       Start     Finish    TurnaroundWeighted
+J1        0         9         9         1.80
+J2        9         12        12        4.00
+J3        2         6         4         1.00
+J4        12        14        11        5.50
+Average turnaround=9.00, average weighted turnaround=3.08
